@@ -1,0 +1,166 @@
+/* Global Styles */
+body {
+  background: url('index.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  color: white;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+/* Navigation Buttons */
+.nav-buttons {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: rgba(48, 114, 131, 0.8);
+  border-radius: 5px;
+  padding: 15px;
+  z-index: 1000;
+}
+
+.nav-buttons a {
+  display: block;
+  color: white;
+  margin: 10px 0;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: opacity 0.3s;
+}
+
+.nav-buttons a:hover {
+  opacity: 0.8;
+}
+
+/* Sections Styling */
+header, section {
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: 80px auto 40px;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+}
+
+header {
+  margin-top: 120px;
+}
+
+/* Profile Photo */
+.photo-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.photo-wrapper img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(119, 245, 245, 0.4);
+  background-color: white;
+}
+
+/* Section Images */
+section img {
+  width: 100%;
+  max-width: 600px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* Headings */
+h1 {
+  font-family: 'Georgia', serif;
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #79c9c9;
+  text-shadow: 1px 1px 4px #0d5050;
+}
+
+h2 {
+  font-family: 'Times New Roman', serif;
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  color: #a1dbdb;
+  text-shadow: 1px 1px 3px #074747;
+}
+
+/* Paragraph */
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #d7eaea;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #ccc;
+  font-size: 0.9rem;
+  margin-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Education Section */
+#education {
+  padding: 60px 20px;
+}
+
+.education-item {
+  margin-bottom: 2em;
+}
+
+.education-item h3 {
+  margin-bottom: 0.5em;
+  font-size: 1.3rem;
+  color: #a1dbdb;
+  text-align: center;
+}
+
+.education-item p {
+  margin: 0.3em auto;
+  color: #d7eaea;
+  font-size: 1rem;
+  text-align: center;       
+  max-width: 700px;         
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header, section {
+    margin: 80px 10px 40px;
+    padding: 40px 15px;
+  }
+
+  .nav-buttons {
+    top: auto;
+    bottom: 10px;
+    right: 50%;
+    transform: translateX(50%);
+    display: flex;
+    background: rgba(48, 114, 131, 0.8);
+    padding: 10px 20px;
+    border-radius: 30px;
+  }
+
+  .nav-buttons a {
+    margin: 0 10px;
+    display: inline-block;
+    font-size: 14px;
+  }
+
+  .photo-wrapper img {
+    width: 150px;
+    height: 150px;
+  }
+}
